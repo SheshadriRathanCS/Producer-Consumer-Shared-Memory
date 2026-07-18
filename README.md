@@ -131,7 +131,7 @@ Example:
 
 ---
 
-## Learning Outcomes
+## Concepts Demonstrated
 
 This project provided practical experience with:
 
